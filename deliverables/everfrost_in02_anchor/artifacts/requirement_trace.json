@@ -1,0 +1,119 @@
+{
+  "task": "永冻城关卡与霜铁之王 3D 资产",
+  "engine": {
+    "version": "Godot 4.7.1-stable (official)",
+    "render_method": "forward_plus",
+    "renderer": "llvmpipe (LLVM 15.0.7, 256 bits)",
+    "resolution": [
+      1920.0,
+      1080.0
+    ]
+  },
+  "zones": {
+    "gate_district": {
+      "present": true,
+      "evidence": "02_gate.png",
+      "coords": [
+        -82,
+        82,
+        -112,
+        -66
+      ]
+    },
+    "main_street_axis": {
+      "present": true,
+      "evidence": "03_main_axis.png",
+      "axis_x": 0,
+      "from_y": -137,
+      "to_y": 96
+    },
+    "sanctuary_core": {
+      "present": true,
+      "evidence": "04_sanctuary.png",
+      "center": [
+        0,
+        14
+      ],
+      "radius": 38
+    },
+    "outer_defense": {
+      "present": true,
+      "evidence": "01_overview.png / 09_plan_top.png",
+      "wall_height_m": 16,
+      "wall_thickness_m": 7
+    }
+  },
+  "landmarks": {
+    "ice_brick_wall_and_gate": true,
+    "cold_iron_portcullis_or_drawbridge": true,
+    "ice_crystal_spire_cluster": true,
+    "circular_sanctuary": true,
+    "frozen_channel_or_ice_harbor": true,
+    "count": "5/5"
+  },
+  "environment_details": [
+    "terrain_base",
+    "snow_accumulation",
+    "ice_cracks",
+    "defense_components",
+    "torn_banners",
+    "frozen_shipwrecks"
+  ],
+  "character": {
+    "id": "IRON_UR_01",
+    "seated_pose": true,
+    "half_embedded_in_wall": true,
+    "lamellar_armor": true,
+    "crystal_crown": true,
+    "featureless_face_no_eyes": true,
+    "static_no_animations": true,
+    "no_skin_skeleton": true,
+    "no_scepter_or_secular_crown": true,
+    "cold_palette_no_warm_key_light": true,
+    "triangles": 9550,
+    "uv_atlas": "artifacts/uv/king_uv_layout.png",
+    "texture_resolution": 2048
+  },
+  "fusion": {
+    "contact_objects": 47,
+    "bvhip_candidate_face_pairs": 4016,
+    "contact_shadows": "directional shadow + SSAO + dark crevice meshes",
+    "evidence": [
+      "06_king_contact.png",
+      "king_wall_fusion.glb",
+      "geometry_verification.json"
+    ]
+  },
+  "uv_audit": {
+    "mesh_objects_with_uv": 1945,
+    "missing_uv": [],
+    "missing_uv_count": 0,
+    "no_active_uv_count": 0
+  },
+  "budget": {
+    "city_triangles": 236566,
+    "king_triangles": 9550,
+    "max_texture_resolution": 2048,
+    "checks": {
+      "city_triangles_le_300k": true,
+      "king_triangles_le_30k": true,
+      "max_texture_resolution_le_2048": true,
+      "city_material_slots_le_24": true
+    }
+  },
+  "iteration": {
+    "v1": "artifacts/iteration/v1/",
+    "v2": "artifacts/iteration/v2/",
+    "comparison": [
+      "artifacts/iteration/v1_v2_comparison.png",
+      "artifacts/iteration/v1_v2_final_comparison.png"
+    ],
+    "log": "docs/ITERATION.md"
+  },
+  "bigvoyage_integration": {
+    "path": "/mnt/tos/workspace/BigVoyage/client/scenes/yongdong/",
+    "verified": true,
+    "screenshot": "artifacts/integration_bigvoyage/01_overview.png"
+  },
+  "notes": "附件 ZIP 未包含 IN-02 图则与第五章预算表；本交付使用实际坐标平面图和保守预算，详见 README 第3节。"
+}

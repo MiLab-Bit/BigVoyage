@@ -1,0 +1,36 @@
+{
+  "draw_calls_last_frame": 109,
+  "engine": "Godot 4.7.1-stable (official)",
+  "engine_version": {
+    "build": "official",
+    "hash": "a13da4feb8d8aefc283c3763d33a2f170a18d541",
+    "hex": 263937,
+    "major": 4,
+    "minor": 7,
+    "patch": 1,
+    "status": "stable",
+    "string": "4.7.1-stable (official)",
+    "timestamp": 0
+  },
+  "frames_rendered": 233,
+  "primitives_last_frame": 1200668,
+  "render_method": "forward_plus",
+  "renderer": "llvmpipe (LLVM 15.0.7, 256 bits)",
+  "shots": [
+    "00_aerial_wide",
+    "01_overview",
+    "02_gate",
+    "03_main_axis",
+    "04_sanctuary",
+    "05_king_hero",
+    "06_king_contact",
+    "07_harbor",
+    "08_crystals",
+    "09_plan_top"
+  ],
+  "video_mem_used_mb": 489.770584106445,
+  "viewport": [
+    1920.0,
+    1080.0
+  ]
+}

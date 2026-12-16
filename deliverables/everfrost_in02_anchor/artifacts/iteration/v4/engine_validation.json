@@ -1,0 +1,22 @@
+{
+  "engine": "Godot 4.7.1-stable (official)",
+  "frames_rendered": 197,
+  "render_method": "forward_plus",
+  "renderer": "llvmpipe (LLVM 15.0.7, 256 bits)",
+  "shots": [
+    "00_aerial_wide",
+    "01_overview",
+    "02_gate",
+    "03_main_axis",
+    "04_sanctuary",
+    "05_king_hero",
+    "06_king_contact",
+    "07_harbor",
+    "08_crystals",
+    "09_plan_top"
+  ],
+  "viewport": [
+    1920.0,
+    1080.0
+  ]
+}

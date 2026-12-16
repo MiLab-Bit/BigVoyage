@@ -1,0 +1,136 @@
+{
+  "units": "meters",
+  "north": "+Y",
+  "axis": {
+    "x": 0,
+    "start_y": -137,
+    "gate_y": -100,
+    "street_end_y": -24,
+    "sanctuary_center_y": 14,
+    "king_y": 84,
+    "north_wall_y": 96
+  },
+  "walls": {
+    "x_min": -82,
+    "x_max": 82,
+    "y_min": -100,
+    "y_max": 96,
+    "height": 16,
+    "thickness": 7,
+    "gate_opening_width": 14
+  },
+  "zones": {
+    "gate_district": {
+      "x": [
+        -82,
+        82
+      ],
+      "y": [
+        -112,
+        -66
+      ]
+    },
+    "main_street": {
+      "x": [
+        -11,
+        11
+      ],
+      "y": [
+        -96,
+        -24
+      ]
+    },
+    "sanctuary": {
+      "center": [
+        0,
+        14
+      ],
+      "radius": 38
+    },
+    "outer_defense": {
+      "perimeter": [
+        [
+          -82,
+          -100
+        ],
+        [
+          82,
+          -100
+        ],
+        [
+          82,
+          96
+        ],
+        [
+          -82,
+          96
+        ]
+      ],
+      "outer_breastwork_y": -137,
+      "moat_y": [
+        -128,
+        -112
+      ]
+    },
+    "frozen_harbor": {
+      "x": [
+        88,
+        205
+      ],
+      "y": [
+        -92,
+        98
+      ]
+    }
+  },
+  "landmarks": {
+    "gatehouse": [
+      0,
+      -100
+    ],
+    "portcullis": [
+      0,
+      -104
+    ],
+    "drawbridge": [
+      0,
+      -114
+    ],
+    "sanctuary": [
+      0,
+      14
+    ],
+    "king_wall_fusion": [
+      0,
+      96
+    ],
+    "crystal_clusters": [
+      [
+        -55,
+        28
+      ],
+      [
+        -63,
+        58
+      ],
+      [
+        58,
+        62
+      ]
+    ],
+    "shipwrecks": [
+      [
+        128,
+        -24
+      ],
+      [
+        143,
+        36
+      ],
+      [
+        108,
+        60
+      ]
+    ]
+  }
+}

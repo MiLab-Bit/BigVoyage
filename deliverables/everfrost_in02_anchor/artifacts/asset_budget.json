@@ -1,0 +1,1067 @@
+{
+  "unit": "1 unit = 1 metre",
+  "assets": {
+    "yongdong_city.glb": {
+      "file": "yongdong_city.glb",
+      "bytes": 44582252,
+      "triangles": 236566,
+      "mesh_primitives": 21,
+      "materials": 21,
+      "images": 28,
+      "animations": 0,
+      "skins": 0,
+      "image_info": [
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 503783,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 665772,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 295279,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 570811,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 610232,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 730256,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 448245,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 765397,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 985937,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 712402,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            128
+          ],
+          "bytes": 112489,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 726336,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 743542,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 163043,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 598243,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 728475,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 431431,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 469514,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 966885,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 964406,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 59506,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 6287434,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            512,
+            512
+          ],
+          "bytes": 261753,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            512,
+            512
+          ],
+          "bytes": 139614,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            512,
+            512
+          ],
+          "bytes": 4516,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 1399286,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 1401809,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 794844,
+          "mime": "image/png"
+        }
+      ]
+    },
+    "king_wall_fusion.glb": {
+      "file": "king_wall_fusion.glb",
+      "bytes": 11804228,
+      "triangles": 16338,
+      "mesh_primitives": 73,
+      "materials": 10,
+      "images": 8,
+      "animations": 0,
+      "skins": 0,
+      "image_info": [
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 570811,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 6287434,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 726336,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 743542,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 163043,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 610232,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 730256,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 448245,
+          "mime": "image/png"
+        }
+      ]
+    },
+    "king_character.glb": {
+      "file": "king_character.glb",
+      "bytes": 7142652,
+      "triangles": 9550,
+      "mesh_primitives": 6,
+      "materials": 6,
+      "images": 1,
+      "animations": 0,
+      "skins": 0,
+      "image_info": [
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 6287434,
+          "mime": "image/png"
+        }
+      ]
+    },
+    "kit_gatehouse.glb": {
+      "file": "kit_gatehouse.glb",
+      "bytes": 7229388,
+      "triangles": 16252,
+      "mesh_primitives": 159,
+      "materials": 6,
+      "images": 10,
+      "animations": 0,
+      "skins": 0,
+      "image_info": [
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 503783,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 665772,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 295279,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 598243,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 728475,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 431431,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 610232,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 730256,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 448245,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 570811,
+          "mime": "image/png"
+        }
+      ]
+    },
+    "kit_sanctuary.glb": {
+      "file": "kit_sanctuary.glb",
+      "bytes": 9107084,
+      "triangles": 16370,
+      "mesh_primitives": 92,
+      "materials": 6,
+      "images": 14,
+      "animations": 0,
+      "skins": 0,
+      "image_info": [
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 503783,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 665772,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 295279,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 610232,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 730256,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 448245,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 570811,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 469514,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 966885,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 964406,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "bytes": 59506,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 726336,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 743542,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 163043,
+          "mime": "image/png"
+        }
+      ]
+    },
+    "kit_crystal_cluster.glb": {
+      "file": "kit_crystal_cluster.glb",
+      "bytes": 611248,
+      "triangles": 252,
+      "mesh_primitives": 12,
+      "materials": 2,
+      "images": 1,
+      "animations": 0,
+      "skins": 0,
+      "image_info": [
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 570811,
+          "mime": "image/png"
+        }
+      ]
+    },
+    "prop_shipwreck.glb": {
+      "file": "prop_shipwreck.glb",
+      "bytes": 4667840,
+      "triangles": 5270,
+      "mesh_primitives": 70,
+      "materials": 6,
+      "images": 10,
+      "animations": 0,
+      "skins": 0,
+      "image_info": [
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 598243,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 728475,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 431431,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 570811,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 503783,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 665772,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            1024,
+            1024
+          ],
+          "bytes": 295279,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            512,
+            512
+          ],
+          "bytes": 261753,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            512,
+            512
+          ],
+          "bytes": 139614,
+          "mime": "image/png"
+        },
+        {
+          "size": [
+            512,
+            512
+          ],
+          "bytes": 4516,
+          "mime": "image/png"
+        }
+      ]
+    }
+  },
+  "source_textures": [
+    {
+      "file": "armor_plates_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 752135,
+      "mode": "RGB"
+    },
+    {
+      "file": "armor_plates_metallic.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 75668,
+      "mode": "RGB"
+    },
+    {
+      "file": "armor_plates_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 831405,
+      "mode": "RGB"
+    },
+    {
+      "file": "armor_plates_roughness.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 229463,
+      "mode": "RGB"
+    },
+    {
+      "file": "banner_basecolor.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 139614,
+      "mode": "RGB"
+    },
+    {
+      "file": "banner_normal.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 261753,
+      "mode": "RGB"
+    },
+    {
+      "file": "banner_roughness.png",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 1879,
+      "mode": "RGB"
+    },
+    {
+      "file": "cold_iron_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 665772,
+      "mode": "RGB"
+    },
+    {
+      "file": "cold_iron_metallic.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 103391,
+      "mode": "RGB"
+    },
+    {
+      "file": "cold_iron_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 503783,
+      "mode": "RGB"
+    },
+    {
+      "file": "cold_iron_roughness.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 163552,
+      "mode": "RGB"
+    },
+    {
+      "file": "frozen_wood_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 728475,
+      "mode": "RGB"
+    },
+    {
+      "file": "frozen_wood_metallic.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 3129,
+      "mode": "RGB"
+    },
+    {
+      "file": "frozen_wood_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 598243,
+      "mode": "RGB"
+    },
+    {
+      "file": "frozen_wood_roughness.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 313082,
+      "mode": "RGB"
+    },
+    {
+      "file": "glacier_ice_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1401809,
+      "mode": "RGB"
+    },
+    {
+      "file": "glacier_ice_metallic.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 5334,
+      "mode": "RGB"
+    },
+    {
+      "file": "glacier_ice_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 1399286,
+      "mode": "RGB"
+    },
+    {
+      "file": "glacier_ice_roughness.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 753568,
+      "mode": "RGB"
+    },
+    {
+      "file": "harbor_ice_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 985937,
+      "mode": "RGB"
+    },
+    {
+      "file": "harbor_ice_metallic.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 5329,
+      "mode": "RGB"
+    },
+    {
+      "file": "harbor_ice_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 765397,
+      "mode": "RGB"
+    },
+    {
+      "file": "harbor_ice_roughness.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 652276,
+      "mode": "RGB"
+    },
+    {
+      "file": "ice_bricks_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 730256,
+      "mode": "RGB"
+    },
+    {
+      "file": "ice_bricks_metallic.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 5335,
+      "mode": "RGB"
+    },
+    {
+      "file": "ice_bricks_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 610232,
+      "mode": "RGB"
+    },
+    {
+      "file": "ice_bricks_roughness.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 326585,
+      "mode": "RGB"
+    },
+    {
+      "file": "king_atlas_basecolor.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 6287434,
+      "mode": "RGB"
+    },
+    {
+      "file": "oath_band_basecolor.png",
+      "size": [
+        1024,
+        128
+      ],
+      "bytes": 112489,
+      "mode": "RGB"
+    },
+    {
+      "file": "oath_band_normal.png",
+      "size": [
+        1024,
+        128
+      ],
+      "bytes": 224971,
+      "mode": "RGB"
+    },
+    {
+      "file": "paving_stone_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 743542,
+      "mode": "RGB"
+    },
+    {
+      "file": "paving_stone_metallic.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 5334,
+      "mode": "RGB"
+    },
+    {
+      "file": "paving_stone_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 726336,
+      "mode": "RGB"
+    },
+    {
+      "file": "paving_stone_roughness.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 109299,
+      "mode": "RGB"
+    },
+    {
+      "file": "polar_sky.png",
+      "size": [
+        2048,
+        1024
+      ],
+      "bytes": 2084059,
+      "mode": "RGB"
+    },
+    {
+      "file": "rune_ring_basecolor.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 964406,
+      "mode": "RGB"
+    },
+    {
+      "file": "rune_ring_emission.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 469514,
+      "mode": "RGB"
+    },
+    {
+      "file": "rune_ring_normal.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 966885,
+      "mode": "RGB"
+    },
+    {
+      "file": "rune_ring_roughness.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 16912,
+      "mode": "RGB"
+    },
+    {
+      "file": "snow_basecolor.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 570811,
+      "mode": "RGB"
+    },
+    {
+      "file": "snow_metallic.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 3129,
+      "mode": "RGB"
+    },
+    {
+      "file": "snow_normal.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 783017,
+      "mode": "RGB"
+    },
+    {
+      "file": "snow_roughness.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 154283,
+      "mode": "RGB"
+    }
+  ],
+  "texture_count": 43,
+  "max_texture_resolution": 2048,
+  "source_texture_png_bytes": 27235109,
+  "estimated_uncompressed_rgba8_mip_bytes": 307582278,
+  "estimated_uncompressed_rgba8_mip_mb": 293.3,
+  "city_estimated_uncompressed_rgba8_mip_mb": 212.7,
+  "checks": {
+    "city_triangles_le_300k": true,
+    "king_triangles_le_30k": true,
+    "max_texture_resolution_le_2048": true,
+    "city_material_slots_le_24": true
+  },
+  "budget_note": "Budget assumption: PC Forward+ scene <=300k tris, hero <=30k tris, all texture sets <=2048px; actual IN-02 chapter 5 was not present in the supplied archive, so these conservative limits are documented."
+}

@@ -1,0 +1,46 @@
+{
+  "triangles": 87526,
+  "vertices": 48879,
+  "mesh_objects": 1945,
+  "version": "v6",
+  "city_bounds_m": {
+    "min": [
+      -900.0,
+      -900.0,
+      -17.35
+    ],
+    "max": [
+      900.0,
+      900.0,
+      121.3
+    ],
+    "size": [
+      1800.0,
+      1800.0,
+      138.65
+    ]
+  },
+  "materials": [
+    "M_Banner",
+    "M_ContactCrevice",
+    "M_CrystalIce",
+    "M_DarkIron",
+    "M_DistantIce",
+    "M_FrozenWood",
+    "M_HarborIce",
+    "M_IceBrick",
+    "M_IceCrack",
+    "M_KingAtlas_CrystalIce",
+    "M_KingAtlas_FaceIce",
+    "M_KingAtlas_KingArmor",
+    "M_KingAtlas_KingArmorDark",
+    "M_KingAtlas_OathBand",
+    "M_KingAtlas_Snow",
+    "M_OathBand",
+    "M_Paving",
+    "M_Rope",
+    "M_RuneGlow",
+    "M_RuneRing",
+    "M_Snow"
+  ]
+}

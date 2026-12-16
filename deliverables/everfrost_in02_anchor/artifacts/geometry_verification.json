@@ -1,0 +1,210 @@
+{
+  "king": "King_Character",
+  "contacts": [
+    {
+      "object": "KingWall_GripPier_-1",
+      "overlapping_face_pairs": 516
+    },
+    {
+      "object": "KingWall_GripPier_1",
+      "overlapping_face_pairs": 516
+    },
+    {
+      "object": "KingWall_CentralMass",
+      "overlapping_face_pairs": 292
+    },
+    {
+      "object": "KingWall_LowerGrip_-1",
+      "overlapping_face_pairs": 268
+    },
+    {
+      "object": "KingWall_LowerGrip_1",
+      "overlapping_face_pairs": 268
+    },
+    {
+      "object": "KingWall_TopSnow",
+      "overlapping_face_pairs": 204
+    },
+    {
+      "object": "KingWall_GripShoulder_-1",
+      "overlapping_face_pairs": 138
+    },
+    {
+      "object": "KingWall_GripShoulder_1",
+      "overlapping_face_pairs": 138
+    },
+    {
+      "object": "KingArch_Pier_-1",
+      "overlapping_face_pairs": 84
+    },
+    {
+      "object": "KingArch_Pier_1",
+      "overlapping_face_pairs": 84
+    },
+    {
+      "object": "KingWall_ThighFusion_-1",
+      "overlapping_face_pairs": 68
+    },
+    {
+      "object": "KingWall_ThighFusion_1",
+      "overlapping_face_pairs": 68
+    },
+    {
+      "object": "KingArch_Voussoir_00",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_01",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_02",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_03",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_04",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_05",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_06",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_07",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_08",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_09",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_10",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_11",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_12",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_13",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_14",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_15",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_16",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_17",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingArch_Voussoir_18",
+      "overlapping_face_pairs": 52
+    },
+    {
+      "object": "KingWall_FusionRib_-1_0",
+      "overlapping_face_pairs": 42
+    },
+    {
+      "object": "KingWall_FusionRib_-1_1",
+      "overlapping_face_pairs": 42
+    },
+    {
+      "object": "KingWall_FusionRib_1_0",
+      "overlapping_face_pairs": 42
+    },
+    {
+      "object": "KingWall_FusionRib_1_1",
+      "overlapping_face_pairs": 42
+    },
+    {
+      "object": "KingWall_GripTooth_-1_0",
+      "overlapping_face_pairs": 18
+    },
+    {
+      "object": "KingWall_GripTooth_-1_1",
+      "overlapping_face_pairs": 18
+    },
+    {
+      "object": "KingWall_GripTooth_-1_2",
+      "overlapping_face_pairs": 18
+    },
+    {
+      "object": "KingWall_GripTooth_1_0",
+      "overlapping_face_pairs": 18
+    },
+    {
+      "object": "KingWall_GripTooth_1_1",
+      "overlapping_face_pairs": 18
+    },
+    {
+      "object": "KingWall_GripTooth_1_2",
+      "overlapping_face_pairs": 18
+    },
+    {
+      "object": "KingWall_LowerBlock_-1_0",
+      "overlapping_face_pairs": 18
+    },
+    {
+      "object": "KingWall_LowerBlock_-1_1",
+      "overlapping_face_pairs": 18
+    },
+    {
+      "object": "KingWall_LowerBlock_-1_2",
+      "overlapping_face_pairs": 18
+    },
+    {
+      "object": "KingWall_LowerBlock_1_0",
+      "overlapping_face_pairs": 18
+    },
+    {
+      "object": "KingWall_LowerBlock_1_1",
+      "overlapping_face_pairs": 18
+    },
+    {
+      "object": "KingWall_LowerBlock_1_2",
+      "overlapping_face_pairs": 18
+    }
+  ],
+  "total_overlap_pairs": 4016,
+  "uv_audit": {
+    "mesh_objects_with_uv": 1945,
+    "missing_uv": [],
+    "missing_uv_count": 0,
+    "no_active_uv_count": 0
+  },
+  "king_uv": {
+    "layer": "UVMap",
+    "bounds": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "loops": 20838
+  }
+}

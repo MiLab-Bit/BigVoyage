@@ -2,10 +2,10 @@
 """Generate seamless PBR texture sets for Yongdong / Frost Iron King.
 
 All textures are procedural and authored for this task.  Output:
-  assets/textures/<name>_basecolor.png (sRGB)
-  assets/textures/<name>_normal.png    (OpenGL, linear)
-  assets/textures/<name>_roughness.png (linear)
-  assets/textures/<name>_metallic.png  (linear, where useful)
+  godot/assets/textures/<name>_basecolor.png (sRGB)
+  godot/assets/textures/<name>_normal.png    (OpenGL, linear)
+  godot/assets/textures/<name>_roughness.png (linear)
+  godot/assets/textures/<name>_metallic.png  (linear, where useful)
 """
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "assets" / "textures"
+OUT = ROOT / "godot" / "assets" / "textures"
 OUT.mkdir(parents=True, exist_ok=True)
 
 

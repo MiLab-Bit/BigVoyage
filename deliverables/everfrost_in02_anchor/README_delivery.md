@@ -77,3 +77,13 @@ submitter. Those references do exist in this repository
 `client/assets/art/characters/char_IRON_UR_01_{illu,bust,head}.png`,
 `client/assets/art/env/env_map_frozen_sea.png`) and should be handed to the next
 round as inputs.
+
+## Source maintenance after the anchor submission
+
+The rebuild scripts now read and generate the texture assets in `godot/assets/textures/` and export into `godot/assets/models/`. The king atlas bake temporarily uses private material copies so shared environment materials keep their existing shader graphs. Run the focused Blender check from this delivery directory:
+
+```bash
+blender -b --factory-startup --python-exit-code 1 -P source/blender/test_king_bake.py
+```
+
+The regression uses a shared material and a real Cycles atlas bake; it does not overwrite the historical IN-02 binary assets, screenshots, or evaluation results. Rebuilding and revalidating the complete city is a separate step before promoting regenerated assets.

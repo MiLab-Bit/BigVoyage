@@ -14,7 +14,7 @@ import bpy
 from mathutils import Vector
 
 ROOT = Path(__file__).resolve().parents[2]
-TEX = ROOT / "assets" / "textures"
+TEX = ROOT / "godot" / "assets" / "textures"
 
 
 # ---------------------------------------------------------------------------

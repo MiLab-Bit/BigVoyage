@@ -5,10 +5,10 @@ Run:
   blender -b --factory-startup -P build_yongdong.py -- --version v1
 
 Outputs:
-  assets/models/yongdong_city.glb          (merged runtime level)
-  assets/models/king_wall_fusion.glb       (hero joint asset)
-  assets/models/king_character.glb         (character only, local space)
-  assets/models/kit_*.glb                  (reusable modules)
+  godot/assets/models/yongdong_city.glb          (merged runtime level)
+  godot/assets/models/king_wall_fusion.glb       (hero joint asset)
+  godot/assets/models/king_character.glb         (character only, local space)
+  godot/assets/models/kit_*.glb                  (reusable modules)
   source/blender/yongdong.blend            (inspectable scene)
   artifacts/asset_stats.json
 """
@@ -1687,46 +1687,68 @@ def bake_king_all(king_objs, root):
     img = bpy.data.images.new(img_name, width=res, height=res, alpha=False)
     img.colorspace_settings.name = "sRGB"
 
-    # bake target image must be the active image node in every material slot
-    for mat in ob.data.materials:
-        nt = mat.node_tree
-        if nt is None:
-            continue
-        tex_node = nt.nodes.new("ShaderNodeTexImage")
-        tex_node.image = img
-        tex_node.location = (-300, 500)
-        tex_node.select = True
-        nt.nodes.active = tex_node
+    # Work on copies of the king's material slots. The environment may share
+    # the originals; an emission override must never leak into its PBR shaders.
+    old_mats = list(ob.data.materials)
+    private_mats = []
+    try:
+        for idx, mat in enumerate(old_mats):
+            if mat is None:
+                continue
+            private = mat.copy()
+            private_mats.append(private)
+            ob.data.materials[idx] = private
+        # bake target image must be the active image node in every material slot
+        for mat in ob.data.materials:
+            nt = mat.node_tree if mat else None
+            if nt is None:
+                continue
+            tex_node = nt.nodes.new("ShaderNodeTexImage")
+            tex_node.image = img
+            tex_node.location = (-300, 500)
+            tex_node.select = True
+            nt.nodes.active = tex_node
 
-    # Bake the *base color* through an emission override: a diffuse-color
-    # bake would incorrectly go dark on metallic armor.
-    for mat in ob.data.materials:
-        nt = mat.node_tree
-        if nt is None:
-            continue
-        bsdf = nt.nodes.get("Principled BSDF")
-        out_node = nt.nodes.get("Material Output")
-        if bsdf is None or out_node is None:
-            continue
-        em = nt.nodes.new("ShaderNodeEmission")
-        em.location = (200, 300)
-        if "Base Color" in bsdf.inputs and bsdf.inputs["Base Color"].links:
-            src = bsdf.inputs["Base Color"].links[0].from_socket
-            nt.links.new(src, em.inputs["Color"])
-        else:
-            em.inputs["Color"].default_value = bsdf.inputs["Base Color"].default_value
-        em.inputs["Strength"].default_value = 1.0
-        for link in list(out_node.inputs["Surface"].links):
-            nt.links.remove(link)
-        nt.links.new(em.outputs["Emission"], out_node.inputs["Surface"])
+        # Bake the *base color* through an emission override: a diffuse-color
+        # bake would incorrectly go dark on metallic armor.
+        for mat in ob.data.materials:
+            nt = mat.node_tree if mat else None
+            if nt is None:
+                continue
+            bsdf = nt.nodes.get("Principled BSDF")
+            out_node = nt.nodes.get("Material Output")
+            if bsdf is None or out_node is None:
+                continue
+            em = nt.nodes.new("ShaderNodeEmission")
+            em.location = (200, 300)
+            if "Base Color" in bsdf.inputs and bsdf.inputs["Base Color"].links:
+                src = bsdf.inputs["Base Color"].links[0].from_socket
+                nt.links.new(src, em.inputs["Color"])
+            else:
+                em.inputs["Color"].default_value = bsdf.inputs["Base Color"].default_value
+            em.inputs["Strength"].default_value = 1.0
+            for link in list(out_node.inputs["Surface"].links):
+                nt.links.remove(link)
+            nt.links.new(em.outputs["Emission"], out_node.inputs["Surface"])
 
-    bpy.ops.object.select_all(action="DESELECT")
-    ob.select_set(True)
-    bpy.context.view_layer.objects.active = ob
-    print("[BakeKing] baking 2048 base-color atlas, slots=", len(ob.data.materials))
-    bpy.ops.object.bake(type="EMIT", use_selected_to_active=False, margin=12)
+        bpy.ops.object.select_all(action="DESELECT")
+        ob.select_set(True)
+        bpy.context.view_layer.objects.active = ob
+        print("[BakeKing] baking 2048 base-color atlas, slots=", len(ob.data.materials))
+        bpy.ops.object.bake(type="EMIT", use_selected_to_active=False, margin=12)
 
-    out_dir = ROOT / "assets" / "textures"
+    finally:
+        # Restore even if Cycles fails or is interrupted; originals retain their
+        # node links, selection, active texture and material identity.
+        for idx, original in enumerate(old_mats):
+            ob.data.materials[idx] = original
+        for private in private_mats:
+            bpy.data.materials.remove(private)
+        for other in hidden:
+            if other.name in bpy.data.objects:
+                other.hide_render = False
+
+    out_dir = TEX
     out_dir.mkdir(parents=True, exist_ok=True)
     png_path = out_dir / (img_name + ".png")
     img.file_format = "PNG"
@@ -1735,7 +1757,6 @@ def bake_king_all(king_objs, root):
     print("[BakeKing] saved", png_path)
 
     # one atlas base-color image, PBR variant per original slot
-    old_mats = list(ob.data.materials)
     face_mats = [poly.material_index for poly in ob.data.polygons]
     new_mats = []
     for idx, old in enumerate(old_mats):
@@ -1788,9 +1809,6 @@ def bake_king_all(king_objs, root):
     ob["king_atlas"] = True
     ob.parent = root
 
-    for other in hidden:
-        if other.name in bpy.data.objects:
-            other.hide_render = False
     try:
         scene.render.engine = "BLENDER_EEVEE_NEXT"
     except Exception:
@@ -1915,7 +1933,7 @@ def build(version: str):
 
     # export module GLBs before joining.  Selection includes mesh objects only;
     # roots at origin ensure the exported module is centered on its own anchor.
-    models = ROOT / "assets" / "models"
+    models = ROOT / "godot" / "assets" / "models"
     placed_roots = [(gate_root, (0, GATE_Y, 0)),
                     (sanct_root, (0, SANCT_Y, 0)),
                     (king_root, (0, NORTH_Y, 0))]
